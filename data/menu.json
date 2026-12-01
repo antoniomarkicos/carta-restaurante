@@ -867,6 +867,13 @@
           "sup": 0,
           "name": "Jamón y queso",
           "allergens": []
+        },
+        {
+          "id": 1796149762741,
+          "name": "Sopa de pescado",
+          "sel": false,
+          "allergens": [],
+          "sup": 0
         }
       ]
     },
@@ -995,23 +1002,54 @@
         },
         {
           "id": 1796148878123,
+          "sel": false,
+          "sup": 0,
           "name": "Sopa de pollo con picadillo.",
-          "sel": true,
-          "allergens": [],
-          "sup": 0
+          "allergens": []
         },
         {
           "id": 1796148913224,
+          "sel": false,
+          "sup": 0,
           "name": "Crema de calabacín.",
+          "allergens": []
+        },
+        {
+          "id": 1796148951696,
+          "sel": false,
+          "sup": 0,
+          "name": "Jamón y queso",
+          "allergens": []
+        },
+        {
+          "id": 1796149720637,
+          "name": "Revuelto de setas y gambas",
           "sel": true,
           "allergens": [],
           "sup": 0
         },
         {
-          "id": 1796148951696,
-          "name": "Jamón y queso",
+          "id": 1796149804179,
+          "name": "Pargo a la espalda con patatas",
+          "sel": false,
+          "allergens": [],
+          "sup": 0
+        },
+        {
+          "id": 1796149932479,
+          "name": "Pastel de verduras",
           "sel": true,
           "allergens": [],
+          "sup": 0
+        },
+        {
+          "id": 1796150031010,
+          "name": "Ensaladilla de mariscos",
+          "sel": true,
+          "allergens": [
+            "huevos",
+            "marisco"
+          ],
           "sup": 0
         }
       ]
@@ -1022,7 +1060,7 @@
       "dishes": [
         {
           "id": 1790964051823.2144,
-          "sel": true,
+          "sel": false,
           "sup": 0,
           "name": "Solomillo de cerdo en salsa de champiñón",
           "allergens": [
@@ -1032,7 +1070,7 @@
         },
         {
           "id": 1790964051823.5005,
-          "sel": false,
+          "sel": true,
           "sup": 0,
           "name": "Abanico ibérico con patatas y pimientos",
           "allergens": []
@@ -1090,7 +1128,7 @@
         },
         {
           "id": 1790964051823.5967,
-          "sel": true,
+          "sel": false,
           "sup": 0,
           "name": "Lomo de Atún rojo con verduras",
           "allergens": [
@@ -1141,6 +1179,13 @@
           "allergens": [
             "pescado"
           ]
+        },
+        {
+          "id": 1796149974800,
+          "name": "Pargo a la espalda con patatas",
+          "sel": true,
+          "allergens": [],
+          "sup": 0
         }
       ]
     },
