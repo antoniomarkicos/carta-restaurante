@@ -39,7 +39,7 @@
         },
         {
           "id": 1792404533018,
-          "sel": true,
+          "sel": false,
           "sup": 0,
           "name": "Caldo con pelotas.",
           "allergens": []
@@ -129,132 +129,95 @@
         },
         {
           "id": 1793272245132,
-          "name": "Cocido",
           "sel": false,
+          "sup": 0,
+          "name": "Cocido",
           "allergens": [
             "gluten"
-          ],
-          "sup": 0
+          ]
         },
         {
           "id": 1793618882768,
-          "name": "Entremeses",
           "sel": false,
+          "sup": 0,
+          "name": "Entremeses",
           "allergens": [
             "lacteos",
             "huevos"
-          ],
-          "sup": 0
+          ]
         },
         {
           "id": 1793789663601,
-          "name": "Pixto con huevo",
           "sel": false,
+          "sup": 0,
+          "name": "Pixto con huevo",
           "allergens": [
             "huevos"
-          ],
-          "sup": 0
+          ]
         },
         {
           "id": 1793789703821,
-          "name": "Champiñones con salsa verde.",
           "sel": false,
-          "allergens": [],
-          "sup": 0
+          "sup": 0,
+          "name": "Champiñones con salsa verde.",
+          "allergens": []
         },
         {
           "id": 1793789729953,
-          "name": "Pastel de puerros",
           "sel": false,
+          "sup": 0,
+          "name": "Pastel de puerros",
           "allergens": [
             "lacteos",
             "huevos"
-          ],
-          "sup": 0
+          ]
         },
         {
           "id": 1793874127931,
-          "name": "Alcachofas con jamón",
           "sel": false,
-          "allergens": [],
-          "sup": 0
+          "sup": 0,
+          "name": "Alcachofas con jamón",
+          "allergens": []
         },
         {
           "id": 1793876225138,
-          "name": "Mejillones a la vinagreta",
           "sel": false,
-          "allergens": [],
-          "sup": 0
+          "sup": 0,
+          "name": "Mejillones a la vinagreta",
+          "allergens": []
         },
         {
           "id": 1794479395131,
-          "name": "Revuelto de setas",
           "sel": false,
+          "sup": 0,
+          "name": "Revuelto de setas",
           "allergens": [
             "huevos"
-          ],
-          "sup": 0
+          ]
         },
         {
           "id": 1794479465980,
-          "name": "Entremeses.",
           "sel": false,
-          "allergens": [],
-          "sup": 0
+          "sup": 0,
+          "name": "Entremeses.",
+          "allergens": []
         },
         {
           "id": 1795087340324,
-          "name": "Salteado de espárragos y ajetes",
           "sel": false,
-          "allergens": [],
-          "sup": 0
+          "sup": 0,
+          "name": "Salteado de espárragos y ajetes",
+          "allergens": []
         },
         {
           "id": 1795432830014,
+          "sel": false,
+          "sup": 0,
           "name": "Mixta de ensaladillas",
-          "sel": false,
           "allergens": [
             "lacteos",
             "huevos"
-          ],
-          "sup": 0
-        },
-        {
-          "id": 1795610088255,
-          "name": "Macarrones a la boloñesa",
-          "sel": false,
-          "allergens": [
-            "gluten",
-            "huevos"
-          ],
-          "sup": 0
-        },
-        {
-          "id": 1795951985140,
-          "name": "Pastel de verduras",
-          "sel": false,
-          "allergens": [
-            "lacteos"
-          ],
-          "sup": 0
-        },
-        {
-          "id": 1796039230989,
-          "name": "Ensaladilla de mariscos",
-          "sel": true,
-          "allergens": [
-            "lacteos",
-            "huevos",
-            "marisco"
-          ],
-          "sup": 0
-        },
-        {
-          "id": 1796039275322,
-          "name": "Serás con jamón.",
-          "sel": true,
-          "allergens": [],
-          "sup": 0
+          ]
         }
       ]
     },
@@ -293,7 +256,7 @@
         },
         {
           "id": 1792404679778,
-          "sel": false,
+          "sel": true,
           "sup": 0,
           "name": "Boqueron rebozado.",
           "allergens": [
@@ -310,12 +273,12 @@
         },
         {
           "id": 1792406766946,
+          "sel": false,
+          "sup": 0,
           "name": "Filete de atún.",
-          "sel": true,
           "allergens": [
             "pescado"
-          ],
-          "sup": 0
+          ]
         },
         {
           "id": 1792578628651,
@@ -326,129 +289,106 @@
         },
         {
           "id": 1793618925751,
-          "name": "Pechuga empanada",
           "sel": false,
+          "sup": 0,
+          "name": "Pechuga empanada",
           "allergens": [
             "gluten",
             "huevos"
-          ],
-          "sup": 0
+          ]
         },
         {
           "id": 1793272280363,
+          "sel": true,
+          "sup": 0,
           "name": "Alitas de pollo",
-          "sel": false,
-          "allergens": [],
-          "sup": 0
+          "allergens": []
         },
         {
           "id": 1793789750073,
-          "name": "Migas",
           "sel": false,
+          "sup": 0,
+          "name": "Migas",
           "allergens": [
             "gluten"
-          ],
-          "sup": 0
+          ]
         },
         {
           "id": 1793789808190,
-          "name": "Berenjena rellena de pescado",
           "sel": false,
+          "sup": 0,
+          "name": "Berenjena rellena de pescado",
           "allergens": [
             "lacteos",
             "marisco"
-          ],
-          "sup": 0
+          ]
         },
         {
           "id": 1793789830914,
-          "name": "Lomo con huevo",
           "sel": false,
+          "sup": 0,
+          "name": "Lomo con huevo",
           "allergens": [
             "huevos"
-          ],
-          "sup": 0
+          ]
         },
         {
           "id": 1793874165738,
-          "name": "Lasaña",
           "sel": false,
+          "sup": 0,
+          "name": "Lasaña",
           "allergens": [
             "gluten",
             "lacteos",
             "huevos"
-          ],
-          "sup": 0
+          ]
         },
         {
           "id": 1793876248671,
-          "name": "Lomo empanado",
           "sel": false,
+          "sup": 0,
+          "name": "Lomo empanado",
           "allergens": [
             "gluten",
             "huevos"
-          ],
-          "sup": 0
+          ]
         },
         {
           "id": 1794479511837,
-          "name": "Muslo de pollo al horno.",
           "sel": false,
-          "allergens": [],
-          "sup": 0
+          "sup": 0,
+          "name": "Muslo de pollo al horno.",
+          "allergens": []
         },
         {
           "id": 1794829147021,
-          "name": "Filete de cabeza con huevo y patatas",
           "sel": false,
+          "sup": 0,
+          "name": "Filete de cabeza con huevo y patatas",
           "allergens": [
             "huevos"
-          ],
-          "sup": 0
+          ]
         },
         {
           "id": 1795000215598,
-          "name": "Lomo adobado con huevo",
           "sel": false,
-          "allergens": [],
-          "sup": 0
+          "sup": 0,
+          "name": "Lomo adobado con huevo",
+          "allergens": []
         },
         {
           "id": 1795000247848,
-          "name": "Pechuga plancha con huevo",
           "sel": false,
-          "allergens": [],
-          "sup": 0
+          "sup": 0,
+          "name": "Pechuga plancha con huevo",
+          "allergens": []
         },
         {
           "id": 1795087389957,
+          "sel": false,
+          "sup": 0,
           "name": "Sepia en salsa verde",
-          "sel": false,
-          "allergens": [],
-          "sup": 0
-        },
-        {
-          "id": 1795952024111,
-          "name": "Asado de carrillada",
-          "sel": true,
-          "allergens": [],
-          "sup": 0
-        },
-        {
-          "id": 1795952068636,
-          "name": "Solomillo en salsa champiñón",
-          "sel": false,
-          "allergens": [
-            "lacteos"
-          ],
-          "sup": 0
-        },
-        {
-          "id": 1795952178911,
-          "name": "Atún rojo con pixto",
-          "sel": false,
-          "allergens": [],
-          "sup": 0
+          "allergens": []
         }
       ]
     },
@@ -458,17 +398,17 @@
       "dishes": [
         {
           "id": 6,
+          "sel": true,
+          "sup": 0,
           "name": "Flan de Huevo",
-          "sel": false,
           "allergens": [
             "lacteos",
             "huevos"
-          ],
-          "sup": 0
+          ]
         },
         {
           "id": 1792403909736,
-          "sel": true,
+          "sel": false,
           "sup": 0,
           "name": "Tiramisú",
           "allergens": [
@@ -479,7 +419,7 @@
         },
         {
           "id": 1792404698887,
-          "sel": false,
+          "sel": true,
           "sup": 0,
           "name": "Piña",
           "allergens": []
@@ -495,14 +435,14 @@
         },
         {
           "id": 1792427751039,
-          "sel": false,
+          "sel": true,
           "sup": 0,
           "name": "Crema de almendra",
           "allergens": []
         },
         {
           "id": 1792427782916,
-          "sel": true,
+          "sel": false,
           "sup": 0,
           "name": "Tarta de la abuela",
           "allergens": [
@@ -523,17 +463,10 @@
         },
         {
           "id": 1793619025038,
-          "name": "Melocotón",
           "sel": false,
-          "allergens": [],
-          "sup": 0
-        },
-        {
-          "id": 1795952101849,
-          "name": "Fruta",
-          "sel": true,
-          "allergens": [],
-          "sup": 0
+          "sup": 0,
+          "name": "Melocotón",
+          "allergens": []
         }
       ]
     }
@@ -556,10 +489,10 @@
         },
         {
           "id": 1795117512269,
-          "name": "Tomate raf con lomo de atún",
           "sel": false,
-          "allergens": [],
-          "sup": 0
+          "sup": 0,
+          "name": "Tomate raf con lomo de atún",
+          "allergens": []
         },
         {
           "id": 1790964051822.6707,
@@ -620,14 +553,14 @@
         },
         {
           "id": 1790964051822.9783,
-          "sel": true,
+          "sel": false,
           "sup": 0,
           "name": "Pastel de verduras",
           "allergens": []
         },
         {
           "id": 1790964051822.1626,
-          "sel": true,
+          "sel": false,
           "sup": 0,
           "name": "Sepia a la plancha (Salsa verde)",
           "allergens": [
@@ -930,26 +863,16 @@
         },
         {
           "id": 1793389485497,
+          "sel": false,
+          "sup": 0,
           "name": "Jamón y queso",
-          "sel": true,
-          "allergens": [],
-          "sup": 0
-        },
-        {
-          "id": 1795695529041,
-          "name": "Croquetas caseras variadas",
-          "sel": true,
-          "allergens": [
-            "gluten",
-            "huevos"
-          ],
-          "sup": 0
+          "allergens": []
         }
       ]
     },
     {
       "id": "esp_primeros",
-      "title": "PRIMER PLATO",
+      "title": "PRIMER PLATO (A ELEGIR)",
       "dishes": [
         {
           "id": 1790964051823.2144,
@@ -1063,27 +986,32 @@
         },
         {
           "id": 1790964051823.9495,
-          "name": "Ijada de atún Rojo con pixto.",
           "sel": false,
+          "sup": 0,
+          "name": "Ijada de atún 250 gr",
           "allergens": [
             "pescado"
-          ],
-          "sup": 0
+          ]
         },
         {
-          "id": 1795679757469,
-          "name": "Paletilla de cordero en salsa.",
-          "sel": false,
+          "id": 1796148878123,
+          "name": "Sopa de pollo con picadillo.",
+          "sel": true,
           "allergens": [],
           "sup": 0
         },
         {
-          "id": 1795679785201,
-          "name": "Lomo de bacalao a la espalda",
-          "sel": false,
-          "allergens": [
-            "pescado"
-          ],
+          "id": 1796148913224,
+          "name": "Crema de calabacín.",
+          "sel": true,
+          "allergens": [],
+          "sup": 0
+        },
+        {
+          "id": 1796148951696,
+          "name": "Jamón y queso",
+          "sel": true,
+          "allergens": [],
           "sup": 0
         }
       ]
@@ -1094,7 +1022,7 @@
       "dishes": [
         {
           "id": 1790964051823.2144,
-          "sel": false,
+          "sel": true,
           "sup": 0,
           "name": "Solomillo de cerdo en salsa de champiñón",
           "allergens": [
@@ -1104,7 +1032,7 @@
         },
         {
           "id": 1790964051823.5005,
-          "sel": true,
+          "sel": false,
           "sup": 0,
           "name": "Abanico ibérico con patatas y pimientos",
           "allergens": []
@@ -1207,28 +1135,12 @@
         },
         {
           "id": 1790964051823.9495,
-          "name": "Ijada de atún Rojo con verduras",
           "sel": false,
+          "sup": 0,
+          "name": "Ijada de atún 250 gr",
           "allergens": [
             "pescado"
-          ],
-          "sup": 0
-        },
-        {
-          "id": 1795679906981,
-          "name": "Lomo de bacalao a la espalda",
-          "sel": false,
-          "allergens": [
-            "pescado"
-          ],
-          "sup": 0
-        },
-        {
-          "id": 1795679942029,
-          "name": "Paletilla de cordero en salsa",
-          "sel": false,
-          "allergens": [],
-          "sup": 0
+          ]
         }
       ]
     },
@@ -1771,42 +1683,42 @@
         },
         {
           "id": 1790964051870,
-          "name": "Entrecot parrilla (Vaca vieja)",
           "sel": false,
-          "allergens": [],
+          "name": "Entrecot parrilla (Vaca vieja)",
           "price": 24.5,
+          "allergens": [],
           "priceType": "fixed"
         },
         {
           "id": 1793999175438,
-          "name": "Solomillo de ternera",
           "sel": false,
-          "allergens": [],
+          "name": "Solomillo de ternera",
           "price": 25,
+          "allergens": [],
           "priceType": "fixed"
         },
         {
           "id": 1790964051871,
-          "name": "Paletilla de cordero en salsa",
           "sel": false,
-          "allergens": [],
+          "name": "Paletilla de cordero en salsa",
           "price": 19,
+          "allergens": [],
           "priceType": "fixed"
         },
         {
           "id": 1795437250937,
-          "name": "Paletilla de cabrito al horno",
           "sel": false,
-          "allergens": [],
+          "name": "Paletilla de cabrito al horno",
           "price": 28,
+          "allergens": [],
           "priceType": "fixed"
         },
         {
           "id": 1790964051872,
-          "name": "Lomo alto de wagyu 250gr",
           "sel": false,
-          "allergens": [],
+          "name": "Lomo alto de wagyu 250gr",
           "price": 50,
+          "allergens": [],
           "priceType": "fixed"
         },
         {
@@ -2115,10 +2027,10 @@
         },
         {
           "id": 1792843267512,
-          "name": "Taulla 6 meses( ribera del Duero).",
           "sel": false,
-          "allergens": [],
-          "price": 19
+          "name": "Taulla 6 meses( ribera del Duero).",
+          "price": 19,
+          "allergens": []
         },
         {
           "id": 411,
