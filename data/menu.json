@@ -39,7 +39,7 @@
         },
         {
           "id": 1792404533018,
-          "sel": false,
+          "sel": true,
           "sup": 0,
           "name": "Caldo con pelotas.",
           "allergens": []
@@ -218,6 +218,43 @@
             "huevos"
           ],
           "sup": 0
+        },
+        {
+          "id": 1795610088255,
+          "name": "Macarrones a la boloñesa",
+          "sel": false,
+          "allergens": [
+            "gluten",
+            "huevos"
+          ],
+          "sup": 0
+        },
+        {
+          "id": 1795951985140,
+          "name": "Pastel de verduras",
+          "sel": false,
+          "allergens": [
+            "lacteos"
+          ],
+          "sup": 0
+        },
+        {
+          "id": 1796039230989,
+          "name": "Ensaladilla de mariscos",
+          "sel": true,
+          "allergens": [
+            "lacteos",
+            "huevos",
+            "marisco"
+          ],
+          "sup": 0
+        },
+        {
+          "id": 1796039275322,
+          "name": "Serás con jamón.",
+          "sel": true,
+          "allergens": [],
+          "sup": 0
         }
       ]
     },
@@ -256,7 +293,7 @@
         },
         {
           "id": 1792404679778,
-          "sel": true,
+          "sel": false,
           "sup": 0,
           "name": "Boqueron rebozado.",
           "allergens": [
@@ -274,7 +311,7 @@
         {
           "id": 1792406766946,
           "name": "Filete de atún.",
-          "sel": false,
+          "sel": true,
           "allergens": [
             "pescado"
           ],
@@ -300,7 +337,7 @@
         {
           "id": 1793272280363,
           "name": "Alitas de pollo",
-          "sel": true,
+          "sel": false,
           "allergens": [],
           "sup": 0
         },
@@ -389,6 +426,29 @@
           "sel": false,
           "allergens": [],
           "sup": 0
+        },
+        {
+          "id": 1795952024111,
+          "name": "Asado de carrillada",
+          "sel": true,
+          "allergens": [],
+          "sup": 0
+        },
+        {
+          "id": 1795952068636,
+          "name": "Solomillo en salsa champiñón",
+          "sel": false,
+          "allergens": [
+            "lacteos"
+          ],
+          "sup": 0
+        },
+        {
+          "id": 1795952178911,
+          "name": "Atún rojo con pixto",
+          "sel": false,
+          "allergens": [],
+          "sup": 0
         }
       ]
     },
@@ -399,7 +459,7 @@
         {
           "id": 6,
           "name": "Flan de Huevo",
-          "sel": true,
+          "sel": false,
           "allergens": [
             "lacteos",
             "huevos"
@@ -408,7 +468,7 @@
         },
         {
           "id": 1792403909736,
-          "sel": false,
+          "sel": true,
           "sup": 0,
           "name": "Tiramisú",
           "allergens": [
@@ -419,7 +479,7 @@
         },
         {
           "id": 1792404698887,
-          "sel": true,
+          "sel": false,
           "sup": 0,
           "name": "Piña",
           "allergens": []
@@ -435,14 +495,14 @@
         },
         {
           "id": 1792427751039,
-          "sel": true,
+          "sel": false,
           "sup": 0,
           "name": "Crema de almendra",
           "allergens": []
         },
         {
           "id": 1792427782916,
-          "sel": false,
+          "sel": true,
           "sup": 0,
           "name": "Tarta de la abuela",
           "allergens": [
@@ -467,6 +527,13 @@
           "sel": false,
           "allergens": [],
           "sup": 0
+        },
+        {
+          "id": 1795952101849,
+          "name": "Fruta",
+          "sel": true,
+          "allergens": [],
+          "sup": 0
         }
       ]
     }
@@ -478,7 +545,7 @@
       "dishes": [
         {
           "id": 1790964051823.0674,
-          "sel": false,
+          "sel": true,
           "sup": 0,
           "name": "Ensalada de la casa",
           "allergens": [
@@ -490,7 +557,7 @@
         {
           "id": 1795117512269,
           "name": "Tomate raf con lomo de atún",
-          "sel": true,
+          "sel": false,
           "allergens": [],
           "sup": 0
         },
@@ -503,7 +570,7 @@
         },
         {
           "id": 1790964051822.527,
-          "sel": true,
+          "sel": false,
           "sup": 0,
           "name": "Calamar nacional a la Andaluza",
           "allergens": []
@@ -560,7 +627,7 @@
         },
         {
           "id": 1790964051822.1626,
-          "sel": false,
+          "sel": true,
           "sup": 0,
           "name": "Sepia a la plancha (Salsa verde)",
           "allergens": [
@@ -588,7 +655,7 @@
         },
         {
           "id": 1790964051822.128,
-          "sel": true,
+          "sel": false,
           "sup": 0,
           "name": "Albóndigas de bacalao (ud.)",
           "allergens": [
@@ -683,7 +750,7 @@
         },
         {
           "id": 1790964051822.1284,
-          "sel": true,
+          "sel": false,
           "sup": 0,
           "name": "Cazuela de Gambas",
           "allergens": [
@@ -864,8 +931,18 @@
         {
           "id": 1793389485497,
           "name": "Jamón y queso",
-          "sel": false,
+          "sel": true,
           "allergens": [],
+          "sup": 0
+        },
+        {
+          "id": 1795695529041,
+          "name": "Croquetas caseras variadas",
+          "sel": true,
+          "allergens": [
+            "gluten",
+            "huevos"
+          ],
           "sup": 0
         }
       ]
@@ -986,12 +1063,28 @@
         },
         {
           "id": 1790964051823.9495,
+          "name": "Ijada de atún Rojo con pixto.",
           "sel": false,
-          "sup": 0,
-          "name": "Ijada de atún 250 gr",
           "allergens": [
             "pescado"
-          ]
+          ],
+          "sup": 0
+        },
+        {
+          "id": 1795679757469,
+          "name": "Paletilla de cordero en salsa.",
+          "sel": false,
+          "allergens": [],
+          "sup": 0
+        },
+        {
+          "id": 1795679785201,
+          "name": "Lomo de bacalao a la espalda",
+          "sel": false,
+          "allergens": [
+            "pescado"
+          ],
+          "sup": 0
         }
       ]
     },
@@ -1114,12 +1207,28 @@
         },
         {
           "id": 1790964051823.9495,
+          "name": "Ijada de atún Rojo con verduras",
           "sel": false,
-          "sup": 0,
-          "name": "Ijada de atún 250 gr",
           "allergens": [
             "pescado"
-          ]
+          ],
+          "sup": 0
+        },
+        {
+          "id": 1795679906981,
+          "name": "Lomo de bacalao a la espalda",
+          "sel": false,
+          "allergens": [
+            "pescado"
+          ],
+          "sup": 0
+        },
+        {
+          "id": 1795679942029,
+          "name": "Paletilla de cordero en salsa",
+          "sel": false,
+          "allergens": [],
+          "sup": 0
         }
       ]
     },
